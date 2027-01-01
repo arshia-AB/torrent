@@ -1,3 +1,11 @@
 # Project exclude paths
 /out/
 *.zip
+
+# Local IDE settings, compiled classes and example folders
+.idea/
+*.iml
+out/
+*.class
+JavaSimpleBitTorrent-Initial/JavaSimpleBitTorrent-Initial/demo-peer-a/
+JavaSimpleBitTorrent-Initial/JavaSimpleBitTorrent-Initial/demo-peer-b/
